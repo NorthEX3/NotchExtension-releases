@@ -4,6 +4,14 @@
         <title>NotchTray</title>
         <item>
             <title>1.0</title>
+            <pubDate>Thu, 24 Dec 2026 15:28:05 +0900</pubDate>
+            <sparkle:version>159</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/NorthEX3/NotchExtension-releases/releases/download/v1.0-159-reseller/NotchTray-1.0-159.dmg" length="3000356" type="application/octet-stream" sparkle:edSignature="huZ2jVkrfJCoYYl84LncfR/Dm5MdA9TVEw5sStYZ9gQUMZ6NIpP/ayL8eupZMtrih+dioXKmT3F+K5pQpzaNCg=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Fri, 20 Nov 2026 23:26:56 +0900</pubDate>
             <sparkle:version>149</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
