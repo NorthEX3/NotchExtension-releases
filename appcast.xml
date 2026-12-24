@@ -4,6 +4,14 @@
         <title>NotchTray</title>
         <item>
             <title>1.0</title>
+            <pubDate>Thu, 24 Dec 2026 15:23:56 +0900</pubDate>
+            <sparkle:version>159</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/NorthEX3/NotchExtension-releases/releases/download/v1.0-159/NotchTray-1.0-159.dmg" length="3000444" type="application/octet-stream" sparkle:edSignature="Dg0m0tJvlFuWRb/0vXa3TbelN9O6rdFqxE9M8mnFy6c5+ASbngumSrl6e8NypFe+GwqLENa30wGT/PO6+DlpBQ=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Tue, 24 Nov 2026 18:39:29 +0900</pubDate>
             <sparkle:version>154</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/NorthEX3/NotchExtension-releases/releases/download/v1.0-150/NotchTray-1.0-150.dmg" length="2786527" type="application/octet-stream" sparkle:edSignature="dqGbnAkl8hwGFQhVwRDUZjUFiVeoohB74ipoFAqYAxXPOEylqkXFiJDtZw/JEBZ2LwkPjq53CeXoHJ4K/9p+BA=="/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Fri, 20 Nov 2026 23:26:29 +0900</pubDate>
-            <sparkle:version>149</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/NorthEX3/NotchExtension-releases/releases/download/v1.0-149/NotchTray-1.0-149.dmg" length="2786508" type="application/octet-stream" sparkle:edSignature="0om8o15iwU+oyku7NAL+oOlEzHQI1xnIlYscwFJTz9vaRkvV/Ur5ZH76GZbqLM4zuxlcJVGVtDWi8pgokeeCDQ=="/>
         </item>
     </channel>
 </rss>
